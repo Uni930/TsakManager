@@ -10,12 +10,12 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyCompanyAttribute("TsakManager")]
+[assembly: System.Reflection.AssemblyCompanyAttribute("TaskManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca6db440bdc986a065ebe8521ef430723ee64ec1")]
-[assembly: System.Reflection.AssemblyProductAttribute("TsakManager")]
-[assembly: System.Reflection.AssemblyTitleAttribute("TsakManager")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbf84221aafeba0a8b838c93fca58bb04f5b70f9")]
+[assembly: System.Reflection.AssemblyProductAttribute("TaskManager")]
+[assembly: System.Reflection.AssemblyTitleAttribute("TaskManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 
 // 由 MSBuild WriteCodeFragment 類別產生。

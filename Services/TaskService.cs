@@ -1,29 +1,42 @@
 ﻿using TaskManager.Models;
+using TaskManager.Repositories;
+using TaskManager.Services;
+using TaskStatusEnum = TaskManager.Models.TaskStatus;
 
 namespace TaskManager.Services
 {
     public class TaskService : ITaskService
     {
-        private List<TaskItem> tasks = new();
-        private int nextId = 1;
+        private readonly ITaskRepository repository;
+        private int nextId;
+
+        public TaskService(ITaskRepository repository)
+        {
+            this.repository = repository;
+            nextId = repository.GetAll().Any()
+                ? repository.GetAll().Max(t => t.Id) + 1
+                : 1;
+        }
 
         public void AddTask(string title)
         {
-            tasks.Add(new TaskItem(nextId++, title));
+            var task = new TaskItem(nextId++, title);
+            repository.Add(task);
         }
 
         public void CompleteTask(int id)
         {
-            TaskItem? task = tasks.FirstOrDefault(t => t.Id == id);
+            var task = repository.GetAll().FirstOrDefault(t => t.Id == id);
             if (task != null)
             {
-                task.IsDone = true;
+                task.Status = TaskStatusEnum.Done;
+                repository.Update(task);
             }
         }
 
         public List<TaskItem> GetAllTasks()
         {
-            return tasks;
+            return repository.GetAll();
         }
     }
 }

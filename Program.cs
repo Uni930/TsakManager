@@ -1,41 +1,49 @@
+using TaskManager.Repositories;
 using TaskManager.Services;
 
-ITaskService taskService = new TaskService();
+ITaskService taskService =
+    new TaskService(new JsonTaskRepository());
+
+Console.WriteLine("Task Manager Started");
 
 while (true)
 {
-    Console.WriteLine("\n1. 新增任務");
-    Console.WriteLine("2. 列出任務");
-    Console.WriteLine("3. 完成任務");
-    Console.WriteLine("0. 離開");
+    Console.WriteLine("\n1. Add Task");
+    Console.WriteLine("2. Complete Task");
+    Console.WriteLine("3. List Tasks");
+    Console.WriteLine("4. Exit");
+    Console.Write("Choose: ");
+    var choice = Console.ReadLine();
 
-    Console.Write("請選擇：");
-    string? input = Console.ReadLine();
-
-    if (input == "0") break;
-
-    switch (input)
+    switch (choice)
     {
         case "1":
-            Console.Write("任務名稱：");
-            string? title = Console.ReadLine();
-            if (!string.IsNullOrWhiteSpace(title))
-                taskService.AddTask(title);
-            break;
-
-        case "2":
-            var tasks = taskService.GetAllTasks();
-            foreach (var task in tasks)
+            Console.Write("Task title: ");
+            var title = Console.ReadLine();
+            if (!string.IsNullOrEmpty(title))
             {
-                string status = task.IsDone ? "✔" : "✗";
-                Console.WriteLine($"{task.Id}. [{status}] {task.Title}");
+                taskService.AddTask(title);
+                Console.WriteLine("Task added.");
             }
             break;
-
-        case "3":
-            Console.Write("輸入任務 ID：");
+        case "2":
+            Console.Write("Task ID to complete: ");
             if (int.TryParse(Console.ReadLine(), out int id))
+            {
                 taskService.CompleteTask(id);
+                Console.WriteLine("Task completed.");
+            }
+            break;
+        case "3":
+            var tasks = taskService.GetAllTasks();
+            foreach (var t in tasks)
+                Console.WriteLine($"{t.Id}. {t.Title} - {t.Status}");
+            break;
+        case "4":
+            return;
+        default:
+            Console.WriteLine("Invalid choice");
             break;
     }
 }
+

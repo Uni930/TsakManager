@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\karta\\TsakManager\\TsakManager.csproj": {}
+    "C:\\Users\\karta\\TaskManager\\TaskManager.csproj": {}
   },
   "projects": {
-    "C:\\Users\\karta\\TsakManager\\TsakManager.csproj": {
+    "C:\\Users\\karta\\TaskManager\\TaskManager.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\karta\\TsakManager\\TsakManager.csproj",
-        "projectName": "TsakManager",
-        "projectPath": "C:\\Users\\karta\\TsakManager\\TsakManager.csproj",
+        "projectUniqueName": "C:\\Users\\karta\\TaskManager\\TaskManager.csproj",
+        "projectName": "TaskManager",
+        "projectPath": "C:\\Users\\karta\\TaskManager\\TaskManager.csproj",
         "packagesPath": "C:\\Users\\karta\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\karta\\TsakManager\\obj\\",
+        "outputPath": "C:\\Users\\karta\\TaskManager\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\karta\\AppData\\Roaming\\NuGet\\NuGet.Config"
