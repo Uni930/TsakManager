@@ -1,0 +1,14 @@
+C:\Users\karta\TsakManager\obj\Debug\net8.0\TsakManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karta\TsakManager\obj\Debug\net8.0\TsakManager.AssemblyInfoInputs.cache
+C:\Users\karta\TsakManager\obj\Debug\net8.0\TsakManager.AssemblyInfo.cs
+C:\Users\karta\TsakManager\obj\Debug\net8.0\TsakManager.csproj.CoreCompileInputs.cache
+C:\Users\karta\TsakManager\bin\Debug\net8.0\TsakManager.exe
+C:\Users\karta\TsakManager\bin\Debug\net8.0\TsakManager.deps.json
+C:\Users\karta\TsakManager\bin\Debug\net8.0\TsakManager.runtimeconfig.json
+C:\Users\karta\TsakManager\bin\Debug\net8.0\TsakManager.dll
+C:\Users\karta\TsakManager\bin\Debug\net8.0\TsakManager.pdb
+C:\Users\karta\TsakManager\obj\Debug\net8.0\TsakManager.dll
+C:\Users\karta\TsakManager\obj\Debug\net8.0\refint\TsakManager.dll
+C:\Users\karta\TsakManager\obj\Debug\net8.0\TsakManager.pdb
+C:\Users\karta\TsakManager\obj\Debug\net8.0\TsakManager.genruntimeconfig.cache
+C:\Users\karta\TsakManager\obj\Debug\net8.0\ref\TsakManager.dll
